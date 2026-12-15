@@ -19,7 +19,7 @@ export default function Leaderboard() {
       <ol className="list-group list-group-numbered">
         {leaderboard.map((entry) => (
           <li className="list-group-item d-flex justify-content-between" key={entry.teamName}>
-            <span>{entry.teamName}</span><strong>{entry.totalPoints}</strong>
+            <span><strong>{entry.rank}.</strong> {entry.teamName}</span><strong>{entry.totalPoints}</strong>
           </li>
         ))}
       </ol>
